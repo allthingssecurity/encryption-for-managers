@@ -1,0 +1,17 @@
+What it protects,Where the lock sits,Who holds the key,Where the spare is,When it runs out,Who owns it,Last checked,Notes
+Example (invented): laptops,on the disk of every laptop,"each person, by PIN",head office; two people can look it up,no end date,Head of IT,14 December 2026,Seven older laptops had no lock in January; fixed by the end of that month
+Example (invented): suppliers' access to our servers,a day pass for one named person and one server,the person named on the pass,none; they ask for another pass,four hours; two for the emergency pass,Head of IT,17 December 2026,
+Example (invented): backups,"on every copy, including the offline one; older copies are kept too","two named people, a whole key each",the head office safe; the depot key cabinet,no end date; next restore test in February,Head of IT,17 December 2026,Never write the key itself in this log
+,,,,,,,
+[Laptops],,,,,,,"Write ""not known yet"" where you would be guessing, with a name and a date"
+[Work phones],,,,,,,
+[Email],,,,,,,
+[Our name on email (the seal)],,,,,,,
+[Each portal we send files through],,,,,,,
+[Websites and their certificates: one row each],,,,,,,
+[Server keys],,,,,,,
+[Suppliers' access],,,,,,,
+"[The VPN box, or other way in from outside]",,,,,,,
+[Main system for customers' records],,,,,,,
+[Backups],,,,,,,
+[Anything else that is locked],,,,,,,
